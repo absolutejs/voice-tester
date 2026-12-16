@@ -90,7 +90,7 @@
   },
   "devDependencies": {
     "@absolutejs/ai": "*",
-    "@absolutejs/changelog": "^0.6.0",
+    "@absolutejs/changelog": "^0.10.3",
     "@discordjs/voice": "^0.19",
     "@types/bun": "latest",
     "discord.js": "^14.16.3",
