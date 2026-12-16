@@ -6,6 +6,16 @@
 			"changes": [
 				{
 					"kind": "added",
+					"summary": "Expose a contract 2 package manifest for discovery by developers, agent catalogs and Doctor."
+				}
+			],
+			"date": "2026-12-16",
+			"version": "0.0.4-beta.8"
+		},
+		{
+			"changes": [
+				{
+					"kind": "added",
 					"summary": "Google Meet mode can speak and listen: say() plays Aura speech into the call through a microphone the tester controls, hear() waits for others to talk and transcribes it with timings, admit() lets people in when the tester hosts, userDataDir keeps a signed-in Chrome profile between runs, and a refused guest join now throws a clear error.",
 					"symbols": [
 						"startGoogleMeet",

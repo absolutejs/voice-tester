@@ -1,0 +1,31 @@
+{
+  "contract": 2,
+  "identity": {
+    "name": "@absolutejs/voice-tester",
+    "category": "testing",
+    "tagline": "Test voice services with automated callers",
+    "description": "AI-driven automated tester for @absolutejs/voice services with Twilio, Discord, and Google Meet transports, TTS, STT, LLM callers, scenarios, and reports.",
+    "docsUrl": "https://github.com/absolutejs/voice-tester"
+  },
+  "discovery": {
+    "intents": ["test voice services with automated callers"],
+    "keywords": ["testing", "voice", "tester"]
+  },
+  "integration": {
+    "mode": "code-first",
+    "description": "Run the voice-tester command from the project directory. Import @absolutejs/voice-tester in application code. Additional entry points include ./scenarios, ./discord, ./google-meet."
+  },
+  "settings": {
+    "type": "object",
+    "properties": {}
+  },
+  "wiring": [],
+  "requires": {
+    "peers": [
+      {
+        "name": "@absolutejs/ai",
+        "range": "*"
+      }
+    ]
+  }
+}
