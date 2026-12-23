@@ -231,6 +231,16 @@ await meet.close();
   +-------------------------------+
 ```
 
+## Failures and health
+
+voice-tester is itself a health probe for a voice service: each scenario
+returns a report with the transcript and why the call ended
+(`scenario_hangup`, `timeout`, `transport_closed` or `error`). The CLI exits
+1 with a message when a run can't start or fails. Browser steps (joining
+Google Meet, admitting guests, hearing replies) retry until their deadline,
+then fail with what the meeting showed, such as "Google Meet wouldn't let
+the tester in". It records no health of its own.
+
 ## License
 
 MIT
